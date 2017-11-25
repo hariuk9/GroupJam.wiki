@@ -1,4 +1,4 @@
-**Useful Spotify Endpoints**
+# Useful Spotify Endpoints
 ## Authentication
 * [OAuth Walkthrough](https://developer.spotify.com/web-api/authorization-guide/)
 ## Tracks
